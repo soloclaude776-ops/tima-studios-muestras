@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Propuesta web para Gimnasio Ánima · Tima Studios</title>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ff5a1f;--k:#1b0f0a;--b:#ffe9dc}*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--o);color:var(--k);font:500 18px/1.5 Anybody,sans-serif;overflow-x:clip}a{color:inherit}
+h1,h2{font-weight:900;line-height:.82;letter-spacing:-.03em}.demo{background:var(--k);color:var(--b);text-align:center;font-size:14px;padding:9px 14px}
+.hero{height:calc(100svh - 40px);min-height:600px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:3vh 4vw}
+.hero h1{display:flex;height:58vh;align-items:stretch;gap:.5vw}.hero h1 span{flex:1;display:grid;place-items:center;font-size:23vw;font-stretch:100%;transition:flex .35s cubic-bezier(.2,1.4,.4,1)}.hero h1 span i{font-style:normal;display:block;transition:transform .35s cubic-bezier(.2,1.4,.4,1)}
+#ecg{position:absolute;left:0;right:0;bottom:15vh;width:100%;height:150px;pointer-events:none}.pie{display:flex;justify-content:space-between;align-items:end;gap:20px;position:relative}.pie p{max-width:24em;font-size:20px;font-weight:700;line-height:1.25}
+.btn{background:var(--k);color:var(--b);font:800 19px Anybody;padding:20px 28px;border:0;text-decoration:none;display:inline-block;transition:.25s;cursor:pointer}.btn:hover{font-stretch:140%;letter-spacing:.02em}
+.foto{position:relative;height:110vh;overflow:hidden}.foto img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover}.foto h2{position:absolute;left:4vw;right:4vw;bottom:5vh;color:var(--b);font-size:clamp(54px,11vw,180px)}.foto h2 span{display:block;will-change:transform}
+.sem{background:var(--b);padding:14vh 4vw}.sem h2{font-size:clamp(48px,8vw,130px);margin-bottom:24px}.dias{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:34px 0}.dias button{border:0;background:#f6cdb7;color:var(--k);height:300px;font:900 22px Anybody;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;text-align:left;position:relative;overflow:hidden}.dias button:before{content:"";position:absolute;inset:auto 0 0;height:calc(var(--n)*33.4%);background:var(--o);transition:height .5s cubic-bezier(.2,1.3,.4,1)}.dias span{position:relative}.dias small{position:relative;font:600 15px Anybody;min-height:1.5em}
+.sem output{font-size:clamp(24px,3vw,42px);font-weight:800;line-height:1.15;display:block;margin-bottom:26px;max-width:24em}
+.kb{display:grid;grid-template-columns:1fr 1fr;background:#ff6a10}.kb img{width:100%;height:100%;max-height:900px;object-fit:cover}.kb div{padding:9vh 5vw;align-self:center}.kb blockquote{font-size:clamp(34px,4.6vw,74px);font-weight:900;line-height:.98;letter-spacing:-.02em}.kb p{margin-top:20px}
+footer{background:var(--k);color:var(--b);padding:12vh 4vw 5vh}footer h2{font-size:clamp(60px,14vw,230px);color:var(--o)}footer p{font-size:21px;margin:26px 0}footer small{font-size:14px}
+@media(max-width:800px){.dias{grid-template-columns:repeat(3,1fr)}.dias button{height:170px;font-size:15px;padding:10px}.dias small{font-size:13px}.kb{grid-template-columns:1fr}.pie{flex-direction:column;align-items:start}.hero h1{height:44vh}#ecg{bottom:30vh}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div class="demo">Propuesta de diseño de Tima Studios. No es el sitio oficial de Gimnasio Ánima.</div>
+<header class="hero"><h1 id="t" aria-label="Ánima"><span><i>Á</i></span><span><i>N</i></span><span><i>I</i></span><span><i>M</i></span><span><i>A</i></span></h1><canvas id="ecg"></canvas><div class="pie"><p>Gimnasio en Las Piedras. Se entrena en serio y te tratan bien.</p><a class="btn" href="#sem">Armá tu semana</a></div></header>
+<section class="foto"><img id="f" src="img/1.webp" alt="Clase grupal en movimiento"><h2><span data-s="1">Vení como estés</span><span data-s="-1">Salí mejor</span></h2></section>
+<section class="sem" id="sem"><h2>Armá tu semana</h2><p>Tocá los días que podés. Cada toque suma intensidad, el cuarto lo borra.</p><div class="dias" id="d"></div><output id="o"></output><a class="btn" id="w" target="_blank" rel="noopener">Consultar por WhatsApp</a></section>
+<section class="kb"><img src="img/2.webp" alt="Pesa rusa entre polvo de magnesio"><div><blockquote>“Se entrena muy bien. En un entorno cálido y con respeto.”</blockquote><p>María de los Ángeles, en Google. 4,6 en 105 reseñas.</p></div></section>
+<footer><h2>Arrancá</h2><p>Dr. Pouey 791 esquina Manuel Freire, Las Piedras<br><a href="https://wa.me/59897229105">097 229 105</a></p><small>Imágenes y textos de muestra. En la versión final van las fotos, las clases y los horarios reales.</small></footer>
+<script>
+const $=i=>document.getElementById(i),quiet=matchMedia('(prefers-reduced-motion:reduce)').matches,T=[...$('t').children];
+const st=h=>T.forEach((s,i)=>{const d=Math.abs(i-h),k=Math.max(.45,2-d*.62);s.style.flex=k;s.firstChild.style.transform=`scale(${Math.min(1.12,.42+k*.36)},${.8+k*.34})`});
+let hv=2,free=1;$('t').onpointermove=e=>{const r=$('t').getBoundingClientRect();free=0;st((e.clientX-r.left)/r.width*5-.5)};$('t').onpointerleave=()=>free=1;st(2);if(!quiet)setInterval(()=>{if(free)st(hv=(hv+1)%5)},900);
+const c=$('ecg'),x=c.getContext('2d');const fit=()=>{c.width=c.offsetWidth;c.height=150};fit();addEventListener('resize',fit);
+const w=p=>{p=p%1;return p<.1?Math.sin(p*31.4)*8:p<.16?0:p<.19?-14:p<.23?66:p<.27?-34:p<.42?0:p<.55?Math.sin((p-.42)*24)*14:0};
+(function dr(t){if(scrollY<innerHeight){x.clearRect(0,0,c.width,150);x.lineWidth=7;x.lineJoin='round';x.strokeStyle='#ffe9dc';x.beginPath();const head=(t/3)%(c.width+300);for(let i=0;i<c.width;i+=3){const y=78-w(i/230);const g=head-i;if(quiet||g>0&&g<900||g<-300)x.lineTo(i,y);else x.moveTo(i,y)}x.stroke()}if(!quiet)requestAnimationFrame(dr)})(0);
+let ly=scrollY,v=0;if(!quiet)(function l(){v+=((scrollY-ly)-v)*.12;ly=scrollY;const r=$('f').parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){$('f').style.transform=`translateY(${-r.top*.1}px)`;document.querySelectorAll('[data-s]').forEach(s=>s.style.transform=`translateX(${r.top*.22*s.dataset.s}px) skewX(${Math.max(-18,Math.min(18,v*-.5))}deg)`)}requestAnimationFrame(l)})();
+const D=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],N=['','suave','media','a fondo'],S=[1,0,2,0,1,0];
+const up=()=>{[...$('d').children].forEach((b,i)=>{b.style.setProperty('--n',S[i]);b.lastChild.textContent=N[S[i]]});const a=D.map((d,i)=>S[i]?d.toLowerCase()+' '+N[S[i]]:0).filter(Boolean);$('o').textContent=a.length?`${a.length} ${a.length>1?'días':'día'}: ${a.join(', ')}.`:'Todavía no elegiste ningún día.';$('w').href='https://wa.me/59897229105?text='+encodeURIComponent('Hola, quiero arrancar en Ánima. Puedo: '+(a.join(', ')||'a coordinar')+'.')};
+D.forEach((d,i)=>{const b=document.createElement('button');b.innerHTML=`<span>${d}</span><small></small>`;b.onclick=()=>{S[i]=(S[i]+1)%4;up()};$('d').append(b)});up();
+</script></body></html>
