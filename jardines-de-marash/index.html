@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Propuesta web para Jardines de Marash · Tima Studios</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--n:#071611;--v:#0e2a20;--o:#d9b56b;--c:#f4ecda}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--n);color:var(--c);font:300 18px/1.65 Jost,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cormorant,serif;font-weight:400;line-height:1;text-wrap:balance}a{color:inherit}
+.demo{background:var(--o);color:#17110a;text-align:center;font-size:14px;font-weight:500;padding:8px 16px}
+.hero{position:relative;height:calc(100svh - 38px);min-height:600px;overflow:hidden;display:grid;place-items:end start}
+.hero img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--n) 2%,#07161199 40%,#07161133 75%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.ht{position:relative;z-index:3;padding:0 6vw 9vh;max-width:1000px}
+h1{font-size:clamp(58px,11vw,164px);letter-spacing:-.035em}h1 i{color:var(--o);display:block;padding-left:.6em}
+.ht p{max-width:44ch;margin:26px 0 30px;font-size:20px}
+.btn{display:inline-block;border:1px solid var(--o);color:var(--o);background:none;padding:14px 30px;font:400 17px Jost;text-decoration:none;cursor:pointer;transition:.35s}.btn:hover,.btn:focus-visible{background:var(--o);color:var(--n)}
+.noche{height:340vh;position:relative}.pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.acto{position:absolute;inset:0;display:grid;grid-template-columns:1.1fr 1fr;opacity:0;transition:opacity .7s;pointer-events:none}.acto.on{opacity:1}
+.acto img{width:100%;height:100%;object-fit:cover;clip-path:inset(12% 14% 12% 0);transform:scale(1.08);transition:clip-path 1.1s cubic-bezier(.2,.8,.2,1),transform 1.4s}.acto.on img{clip-path:inset(0);transform:none}
+.acto div{align-self:center;padding:0 6vw}.acto h2{font-size:clamp(48px,7vw,108px);font-style:italic;color:var(--o)}.acto p{margin-top:22px;max-width:36ch;font-size:20px}
+.reloj{position:absolute;right:5vw;top:5vh;z-index:4;font:italic 400 clamp(38px,5vw,70px)/1 Cormorant,serif;font-variant-numeric:lining-nums tabular-nums}
+.inv{padding:16vh 6vw;display:grid;grid-template-columns:1fr minmax(300px,440px);gap:8vw;align-items:center;max-width:1300px;margin:auto}
+.inv h2{font-size:clamp(42px,5.5vw,80px);margin-bottom:18px}
+label{display:block;margin-top:22px;font-size:16px}input,select{width:100%;margin-top:6px;background:var(--v);border:0;border-bottom:1px solid var(--o);color:var(--c);padding:13px;font:400 18px Jost;color-scheme:dark}input[type=range]{padding:0;accent-color:var(--o);background:none;border:0}
+.card{perspective:1200px}.papel{background:var(--c);color:#22332b;text-align:center;padding:64px 34px;min-height:560px;display:grid;align-content:center;gap:20px;transition:transform .2s;box-shadow:0 40px 80px #0008;outline:1px solid #b8954d;outline-offset:-16px}
+.papel h3{font-size:clamp(42px,5vw,62px);font-style:italic;color:#8a6420;overflow-wrap:anywhere}.papel svg{width:92px;margin:auto}
+.dice{background:var(--v);padding:14vh 6vw}.dice blockquote{font:italic 400 clamp(30px,4.4vw,62px)/1.18 Cormorant,serif;max-width:22em;margin:auto}.dice p{max-width:62rem;margin:28px auto 0;color:var(--o)}
+footer{padding:12vh 6vw 6vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:end}footer h2{font-size:clamp(40px,6vw,88px)}small{display:block;padding:0 6vw 30px;font-size:14px;color:#b9c4ba}
+@media(max-width:800px){.acto{grid-template-columns:1fr;grid-template-rows:54% 46%}.acto div{align-self:start;padding-top:26px}.acto p{font-size:18px;margin-top:12px}.reloj{top:3vh}.inv{grid-template-columns:1fr;padding:12vh 6vw}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}canvas{display:none}}
+</style></head><body>
+<div class="demo">Propuesta de diseño de Tima Studios. No es el sitio oficial de Jardines de Marash.</div>
+<header class="hero"><img src="img/1.webp" alt="Jardín iluminado de noche con mesas para una fiesta"><canvas id="l"></canvas>
+<div class="ht"><h1>Jardines <i>de Marash</i></h1><p>Un salón versátil en el Prado, con jardín, cocina, música y un equipo que se ocupa de todo mientras vos festejás.</p><a class="btn" href="#inv">Armá tu invitación</a></div></header>
+<section class="noche"><div class="pin"><div class="reloj" id="r">21:00</div>
+<article class="acto on"><img src="img/1.webp" alt="Mesas en el jardín"><div><h2>Se llega por el jardín</h2><p>Recepción al aire libre, luces entre los árboles y la primera copa en la mano.</p></div></article>
+<article class="acto"><img src="img/3.webp" alt="Mesa servida con flores y velas"><div><h2>La mesa está servida</h2><p>Catering, mozos y decoración coordinados por la misma gente, de principio a fin.</p></div></article>
+<article class="acto"><img src="img/2.webp" alt="Pista de baile iluminada"><div><h2>Y nadie se sienta más</h2><p>Pista iluminada, DJ y barra. El final de la noche que todos recuerdan.</p></div></article></div></section>
+<section class="inv" id="inv"><form onsubmit="return false"><h2>Tu fiesta ya tiene invitación</h2><p>Completá los datos y mirá cómo queda. Después consultá la fecha por WhatsApp.</p>
+<label>Quién festeja<input id="n" value="Valentina" maxlength="28"></label><label>Qué festejan<select id="t"><option>mis 15 años</option><option>nuestro casamiento</option><option>mi cumpleaños</option><option>la fiesta de la empresa</option></select></label><label>Fecha<input id="f" type="date"></label><label>Invitados: <b id="gv">120</b><input id="g" type="range" min="80" max="300" step="10" value="120"></label><br><a class="btn" id="w" target="_blank" rel="noopener">Consultar esta fecha</a></form>
+<div class="card" id="k"><div class="papel"><svg viewBox="0 0 100 60" fill="none" stroke="#8a6420" stroke-width="1.5"><path d="M50 56V12M50 44C30 44 18 34 12 18c18 0 32 8 38 26Zm0 0c20 0 32-10 38-26-18 0-32 8-38 26ZM50 24c-8-6-8-14 0-22 8 8 8 16 0 22Z"/></svg><p>Te invito a celebrar<br><span id="ct"></span></p><h3 id="cn"></h3><p id="cf"></p><p>Jardines de Marash<br>Valdense 3525, Prado</p></div></div></section>
+<section class="dice"><blockquote>“Volví a elegirlos para organizar una fiesta de despedida del trabajo.”</blockquote><p>Loreley, en Google. 4,6 de promedio en 490 reseñas.</p></section>
+<footer><h2>Vení a conocerlo</h2><p>Valdense 3525, Montevideo<br><a href="tel:+59898769069">098 769 069</a><br><a href="https://www.instagram.com/marash.eventos.prado/">@marash.eventos.prado</a></p></footer><small>Imágenes y textos de muestra. En la versión final van las fotos reales del salón.</small>
+<script>
+const $=i=>document.getElementById(i),quiet=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const c=$('l'),x=c.getContext('2d');let P=[];const fit=()=>{c.width=c.offsetWidth;c.height=c.offsetHeight;P=Array.from({length:60},()=>({x:Math.random()*c.width,y:Math.random()*c.height,a:Math.random()*7,s:.3+Math.random()*.7}))};fit();addEventListener('resize',fit);
+if(!quiet)(function d(t){if(scrollY<innerHeight){x.clearRect(0,0,c.width,c.height);for(const p of P){p.a+=.012;p.x+=Math.cos(p.a)*p.s;p.y+=Math.sin(p.a*1.3)*p.s;const o=Math.max(0,Math.sin(t/900+p.a*3));const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,10);g.addColorStop(0,`rgba(255,224,140,${o})`);g.addColorStop(1,'rgba(255,200,90,0)');x.fillStyle=g;x.fillRect(p.x-10,p.y-10,20,20)}}requestAnimationFrame(d)})(0);
+const A=[...document.querySelectorAll('.acto')],N=document.querySelector('.noche'),H=document.querySelector('.hero img');
+const sc=()=>{if(!quiet)H.style.transform=`translateY(${scrollY*.14}px)`;const b=N.getBoundingClientRect(),p=Math.min(.999,Math.max(0,-b.top/(b.height-innerHeight)));A.forEach((a,i)=>a.classList.toggle('on',i==Math.floor(p*3)));const m=1260+Math.round(p*420/5)*5;$('r').textContent=String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};addEventListener('scroll',sc,{passive:true});sc();
+const d=new Date();d.setMonth(d.getMonth()+6);$('f').value=d.toISOString().slice(0,10);
+const up=()=>{const f=$('f').value?new Date($('f').value+'T12:00').toLocaleDateString('es-UY',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'Fecha a confirmar';$('cn').textContent=$('n').value||'Tu nombre';$('ct').textContent=$('t').value;$('cf').textContent=f;$('gv').textContent=$('g').value;$('w').href='https://wa.me/59898769069?text='+encodeURIComponent(`Hola, quiero consultar por ${$('t').value}, ${f}, unas ${$('g').value} personas.`)};document.querySelector('form').addEventListener('input',up);up();
+$('k').onpointermove=e=>{if(quiet)return;const r=$('k').getBoundingClientRect();$('k').firstElementChild.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*16}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*12}deg)`};$('k').onpointerleave=()=>$('k').firstElementChild.style.transform='';
+</script></body></html>
